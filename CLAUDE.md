@@ -109,6 +109,7 @@ The `/design-log` directory contains one file per subsystem, recording what was 
 | `design-log/character-creation.md` | Instinct: why it lives in Step 1, what makes a good Instinct, the FREEDOM principle |
 | `design-log/advancement.md` | XP sources: why Specialism triggers were cut, two-source model rationale |
 | `design-log/perks.md` | Specialism identity: hard gates vs. named moves, why the perk list needs Stonetop-style fictional triggers |
+| `design-log/combat.md` | Combat and turn order: initiative-number idea inspired by Doom Song (open) |
 
 ---
 
