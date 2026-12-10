@@ -68,15 +68,31 @@ The initiative system should extend to ship combat. Nothing here is decided.
 - **Players track it.** The players control and divide up crew members and AI or drones across modules. The GM does not track them. This also keeps GM bookkeeping low.
 - Related: `mechanics/drones.md`.
 
+### Range
+
+Distance between ships uses **simple range bands** (e.g. close, medium, far), not a map. The pilot's moves (chase, evade) shift the range. Weapons would have a preferred band.
+
+### Module damage
+
+- Hits land on **individual modules**, not on the ship as a whole.
+- Each module has a **damage track**, not a couple of boxes. At certain marks on the track something happens, such as a table to roll on when the engineering bay has taken 2 damage.
+- Results are escalating trouble, like a fire breaking out, before the module goes fully offline.
+- Complications are decided case by case. They do not have to pull crew away from their stations. They just need to pose a threat.
+
+### Hazards as initiative actors
+
+Hazards sit on the initiative track like enemies do. Example: a fire gets a number, and every round on that number it deals extra damage to the bay and everyone in that room. The crew can see how long they have to put it out or get out. The same system handles enemies and hazards.
+
 ### Ship combat questions
 
-- How do ship moves interact with distance and range between ships?
-- How do module damage and ship wounds work?
+- **Contested moves.** If two pilots both act on 2, one chasing and one evading, is that a contested roll or do they cancel? Undecided. One idea is the player pilot rolls against the enemy ship's handling, so the GM still doesn't roll.
+- **Who rolls for enemies.** See the open question below. It affects ship combat the same way.
 - How do drones and NPC crew compare to PCs in speed, and can they be upgraded?
 - Do ships have fixed or chosen initiatives per move, like weapons?
 
 ## Open Questions
 
+- **Do enemies roll?** Fixed enemy slots pull towards enemies acting on their own, which normally means a roll. Enemies shouldn't get to do things for free. One option keeps the dice with the players: when an enemy shoots on 4, the targeted player rolls to defend, so the GM still never rolls. Undecided. Check whether Doom Song has GMs roll.
 - **GM moves vs slots.** `rolling.md` says the GM never rolls and enemies act through GM moves on a 1–3. This system may replace GM moves in combat.
   - *Option 1:* enemies only act in their slot. A failed PC roll costs the PC something but gives no free GM move. Cleaner, and leaning this way.
   - *Option 2:* both exist. More PbtA, but a PC can be hit twice for one failure.
