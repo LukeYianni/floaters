@@ -57,6 +57,24 @@ Statuses can shift numbers (e.g. a debilitated enemy acts 1 later). Not listing 
 
 Edge can change numbers slightly. This gives Edge a use beyond +1d.
 
+## Ship Combat (early idea)
+
+The initiative system should extend to ship combat. Nothing here is decided.
+
+- **Modules hold the move lists.** Each ship module has its own available moves, each with a fixed initiative, like weapons do for personal combat. Examples: the gunning bay fires or reloads, the cockpit handles evading, chasing and other distance-based moves, and engineering reroutes power, repairs or overdrives.
+- **One ship move per round.** A character takes **one ship move and one personal action** if they want it. A character can fire the ship's gun and still go fight boarders.
+- **Customisation.** The ship's layout, modules, crew and drones determine what the crew can do and how fast. This works like picking a gun for personal combat. Upgrades could buy speed, e.g. a cheap drone reloads on 6 while a skilled crew member does it on 4.
+- **Empty stations.** Which modules go unused depends on the ship's layout, crew and drones.
+- **Players track it.** The players control and divide up crew members and AI or drones across modules. The GM does not track them. This also keeps GM bookkeeping low.
+- Related: `mechanics/drones.md`.
+
+### Ship combat questions
+
+- How do ship moves interact with distance and range between ships?
+- How do module damage and ship wounds work?
+- How do drones and NPC crew compare to PCs in speed, and can they be upgraded?
+- Do ships have fixed or chosen initiatives per move, like weapons?
+
 ## Open Questions
 
 - **GM moves vs slots.** `rolling.md` says the GM never rolls and enemies act through GM moves on a 1–3. This system may replace GM moves in combat.
