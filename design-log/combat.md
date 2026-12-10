@@ -14,17 +14,27 @@ Combat that is quick and simple but gives players a real decision each round, sl
 
 ## Current Direction
 
-- Each round, every combatant declares **two initiative numbers (1–6)**. Enemies get **one** (provisional).
-- Numbers are declared and revealed **simultaneously and openly**, enemies included.
+- Each round, every combatant declares **two actions**. Enemies get **one** (provisional).
+- **Each move has a fixed initiative (1–6).** Declaring the move fixes its slot. There is no "act at that number or lower".
+- Declarations are made and revealed **simultaneously and openly**, enemies included.
 - Resolution goes **1 first, 6 last**.
-- When your number comes up you may take **any action at that number or lower**. You can change your mind from what you had planned.
+- Declared actions are not cancelled or retimed by other actions. Modifying numbers or stopping an action should be **rare**, because having a declared action cancelled feels bad (like being stunned every round).
+- Timing matters through fiction and position instead: a gun used in melee range might shoot at disadvantage, and killing someone before their slot stops their action.
 - **Ties: the crew goes first.**
 - Actions that need no roll (moving, drawing a weapon) just happen.
 - Combat only, for now.
 
 ### The core tradeoff
 
-Higher numbers are strictly more flexible and cost only speed. Low numbers act first but are limited to a narrow set of actions. The decision each round is commitment and speed against flexibility. This only works if the fast slots are worth wanting, which depends on what lives in each slot.
+The decision each round is "do I do the lighter thing early, or the more impactful thing late?" Moving to a terminal and interacting with it might be a low-initiative turn and nothing else. Someone firing a rocket launcher acts at the end of the round.
+
+Weapons give characters identity: a gun fires on 4, a sword strikes on 3. A melee specialist wants to close the distance and strike before the gunner shoots. Movement is on 2 for everyone, so closing in becomes a cat-and-mouse exchange. That is accepted as fine.
+
+An obvious best combo (e.g. move on 2, shoot on 4 every round) is **also accepted**. Nothing stops it, and the interplay with enemies is what matters.
+
+### Superseded
+
+The earlier version let you act at your declared number **or lower**, and was dropped. It made high numbers a safe default (more flexibility for only a speed cost), and so made low numbers pointless.
 
 ### Initiative is an action category, not a power level
 
@@ -58,7 +68,11 @@ Edge can change numbers slightly. This gives Edge a use beyond +1d.
   - *Size:* ±1 per Edge spent?
   - *Direction:* can it move enemy numbers, not just your own? Would need a fiction trigger and a limit.
 - **Enemy numbers.** One per enemy for now. Squads and hordes could act as a single entity on a single number. Bosses might get two. Unsure.
-- **Same number twice.** Can a combatant declare the same number for both actions?
+- **Shared slots.** If a swordsman and a gunner both move on 2, do the moves happen at once, or does crew-first mean the enemy can always step away after the PC closes in? This affects who wins a chase. Check how Doom Song handles it. Otherwise leave it for playtesting.
+- **Pre-empting later actions.** What can a 2 or 3 do to a 6? Current answer: fiction and position (disadvantage, kills), not cancellation. Not yet worked through.
+- **Targets gone.** What happens to a slow action whose target is already dead or gone by its slot?
+- **Edge, revisited.** The Edge idea (shifting a number by ±1) assumed numbers were chosen. With fixed move initiative it needs rethinking, e.g. as a way to change a move's slot for one round.
+- **Same number twice.** Can a combatant declare two actions at the same initiative?
 - **Slot contents.** Where do Fight, Hunt, Defend, and the weapon moves sit? How do weapon Load and Ammo fit?
 - **Defend.** Holds currently last until you press the attack or the threat resolves. Need to define how that works across rounds.
 - **Entering and leaving.** What starts and ends round-based play, given the game is fiction-first?
